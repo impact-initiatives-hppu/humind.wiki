@@ -1,6 +1,6 @@
 [UnderConstruction] Welcome to the Humind R Package wiki! This guide will provide you with the information needed to understand and use the various compose functions included in the Humind package. The package is designed to , particularly focusing on household and individual-level data, as well as expenditure calculations.
 
-Table of Contents
+##### Table of Contents  
 
     [Introduction](https://github.com/impact-initiatives-hppu/humind/wiki/introduction)
 
