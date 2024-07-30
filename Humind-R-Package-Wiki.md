@@ -2,7 +2,7 @@
 
 Table of Contents
 
-    [Introduction](https://github.com/impact-initiatives-hppu/humind/wiki/_new#introduction)
+    [Introduction](https://github.com/impact-initiatives-hppu/humind/wiki/#introduction)
     [Installation](https://github.com/impact-initiatives-hppu/humind/wiki/_new#installation)
     [Functions Overview](https://github.com/impact-initiatives-hppu/humind/wiki/_new#functions-overview)
     [Detailed Function Documentation](https://github.com/impact-initiatives-hppu/humind/wiki/_new#detailed-function-documentation)
